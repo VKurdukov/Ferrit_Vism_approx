@@ -10,7 +10,7 @@ import datetime
 class FerriteFitterApp:
     def __init__(self, master):
         self.master = master
-        master.title("Ferrite Spectrum Fitter")
+        master.title("Ferrite Spectrum Approxer")
         master.minsize(800, 600)
 
         # Инициализация переменных по умолчанию
